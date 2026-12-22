@@ -1,0 +1,28 @@
+name: "Feature request / Идея"
+description: "Suggest an improvement to Player Archive / Предложить улучшение Player Archive"
+title: "[Idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use an invented example instead of a real profile or archive.
+        Этот запрос публичный. Для примера возьми вымышленный профиль, а не реальный архив.
+  - type: textarea
+    id: goal
+    attributes:
+      label: "What are you trying to do? / Что хочешь сделать?"
+      description: "Tell us what gets in the way today. / Расскажи, что сейчас мешает."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "What would help? / Что помогло бы?"
+      description: "A short example is enough. / Достаточно короткого примера."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Workarounds or alternatives / Что пробовал?"
+      description: "Optional. / Необязательно."

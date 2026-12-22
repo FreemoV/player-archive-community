@@ -1,0 +1,18 @@
+{
+  "name": "player-archive-collector-audit",
+  "version": "0.0.0-candidate",
+  "private": true,
+  "type": "module",
+  "description": "Source snapshot and exact build recipe for the Player Archive hardened Windows collector candidate.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:windows": "node build-windows-zip.mjs"
+  },
+  "devDependencies": {
+    "classic-level": "3.0.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4"
+  }
+}

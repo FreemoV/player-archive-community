@@ -1,0 +1,88 @@
+{
+  "status": "candidate, not a live release",
+  "source_tree": "e9899ce0ebe7510a0b850aa920f821d88f4ef04a",
+  "baseline": "public beta #154",
+  "windows_zip_sha256": "cdcadda7f59431a0ff5a154c58b11dc8e84c883c354e6160ddb26954396221f4",
+  "files": [
+    {
+      "path": "desktop_collector/collect_all.py",
+      "bytes": 20546,
+      "sha256": "9eb2eda6ffbf68009eb7db9aab27d88a0b882c642a1917ebd74043ba89386a44"
+    },
+    {
+      "path": "desktop_collector/windows_library.py",
+      "bytes": 5724,
+      "sha256": "30a5ec7150a43a26c2ec710a48e4c9f2b9749d755864ab1c18887f00c766749c"
+    },
+    {
+      "path": "desktop_collector/galaxy.py",
+      "bytes": 7556,
+      "sha256": "03da844818fb8c6de6f639c73bc10029d21be2cf963d4cb9ae93f20be60fb498"
+    },
+    {
+      "path": "desktop_collector/americas.py",
+      "bytes": 4857,
+      "sha256": "0d8e3999218a0419d4b00d90c7489696ae192d30572ee13e285d346cd30e626c"
+    },
+    {
+      "path": "desktop_collector/archive_bundle.py",
+      "bytes": 10329,
+      "sha256": "f6b4dc234ddd52c8d401f8d749906088f4379052c51d60c96eb32b54de175086"
+    },
+    {
+      "path": "Collect Player Archive.cmd",
+      "bytes": 717,
+      "sha256": "d4970be9bfc2cc5369fee0fadf7a28e01ce7f213f5f37e4ed411bc35e7a3e525"
+    },
+    {
+      "path": "desktop_collector/hydra_leveldb_reader.mjs",
+      "bytes": 129991,
+      "sha256": "4332587687b1304ba905f5e70f752f2cb28c829e856b1eb4503cca51f26e63bf"
+    },
+    {
+      "path": "desktop_collector/classic-level.node",
+      "bytes": 541696,
+      "sha256": "3537a4724d84912b85ff873d0e4f2665580ba7bc917d4f19aa2ed164a76ea7cf"
+    },
+    {
+      "path": "licenses/level-supports/LICENSE",
+      "bytes": 1092,
+      "sha256": "1ce1a8b4e4635a5094bab17856d4c3f149242c1c03d0726bf7123c8a220a7761"
+    },
+    {
+      "path": "licenses/module-error/LICENSE",
+      "bytes": 1067,
+      "sha256": "799c8f7c27ed59e58938c1d641d8a51189eae79bca7edb8d9f31ff26a23f97f8"
+    },
+    {
+      "path": "licenses/level-transcoder/LICENSE",
+      "bytes": 1119,
+      "sha256": "d115d59e1e71a0baa759626119e614fc56ce3ec6759e773b5c7bd0dd69bf028c"
+    },
+    {
+      "path": "licenses/maybe-combine-errors/LICENSE.md",
+      "bytes": 1095,
+      "sha256": "fee03cea50be90ba97e8a5531632b301d557356ab00a3ac36d04ff7f7db8f19a"
+    },
+    {
+      "path": "licenses/abstract-level/LICENSE",
+      "bytes": 1114,
+      "sha256": "138695b014f29b8f907b154feee0fda80545eb8fe7907d92b80db3f3271e21a3"
+    },
+    {
+      "path": "licenses/classic-level/LICENSE",
+      "bytes": 1118,
+      "sha256": "a0fd2d94fa13eafb39be57f69732b3ffa5cdd676e99ad854d3117a79961bfe9a"
+    },
+    {
+      "path": "licenses/leveldb/LICENSE",
+      "bytes": 1484,
+      "sha256": "ccc19f1da0798ed666609b65a5b44dd8b3abe6fc08b9c0592eb76e82e174db19"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 2019,
+      "sha256": "d854820720a5ff3c04d1e6c4295f831a2643e03c3fae2b081b4eaba4c0dbcd9e"
+    }
+  ]
+}

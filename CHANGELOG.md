@@ -1,0 +1,35 @@
+# Обновления / Changelog
+
+Здесь отдельно отмечено, что уже доступно на [сайте](https://player-archive.player-archive-api.workers.dev/), а что ещё проверяется. Планы: [Roadmap](ROADMAP.md).
+
+This page separates changes already available in [the app](https://player-archive.player-archive-api.workers.dev/) from changes still being checked. See the [roadmap](ROADMAP.md) for priorities.
+
+## Бета #155 / Beta #155 · 22.12.2026
+
+**Опубликовано / Live.** [Проверяемый Windows-сборщик / Verifiable Windows collector](collector/README.md).
+
+### Русский
+
+- **Ритм игры.** График показывает подтверждённый прирост между снимками одного источника. Пропуски не считаются нулём, первый снимок не считается новым игровым временем, а минуты на графике не выдаются за игровые сессии.
+- **Карта жанров.** Жанры опираются на подтверждённые сведения об играх, включая официальный жанр издателя и отдельно обозначенные популярные пользовательские метки Steam. Начальный дополнительный индекс ограничен. Если данных нет, жанр не угадывается по названию или обложке. Подтверждённые утилиты не влияют на игровую аналитику, а исходные записи остаются в архиве.
+- **Hydra на Windows.** Временная копия создаётся только в подтверждённой приватной папке локального профиля. Если права или место нельзя проверить, сборщик пропускает Hydra и не меняет сохранённые данные.
+
+### English
+
+- **Game Rhythm.** The chart shows observed increases between snapshots from the same source. Gaps don't count as zero, the first snapshot doesn't count as new playtime, and the chart doesn't represent play sessions.
+- **Genre map.** Classifications use verified game data, including publisher genres and separately identified popular Steam community tags. The initial supplemental index is limited. Missing genres aren't guessed from a title or cover. Confirmed utilities don't affect game analytics; their original records stay in the archive.
+- **Hydra on Windows.** The temporary copy is kept only in a verified private local profile folder. If its location or permissions can't be verified, the collector skips Hydra and doesn't change saved data.
+
+## Бета #154 / Beta #154
+
+### Русский
+
+- **Epic через GOG Galaxy.** Если сборщик Windows не находит подходящих манифестов Epic, можно выбрать свою библиотеку Galaxy и использовать её частичный кэш Epic. Учётные данные Epic для этого не нужны.
+- **Понятный выбор.** Если подходит одна библиотека, сборщик показывает её: Enter подтверждает, 0 пропускает. Если библиотек несколько, выбери одну по номеру. Библиотеки разных аккаунтов не объединяются.
+- **Время и источник.** На карточке источника видно, что получено через Galaxy. Неполное обновление кэша не стирает уже учтённое время. Если локальный манифест и кэш подтверждают, что это одна и та же игра, остаётся одна карточка.
+
+### English
+
+- **Epic via GOG Galaxy.** If the Windows collector finds no usable Epic manifests, you can select your Galaxy library and use its partial Epic cache. No Epic credentials are needed.
+- **Explicit choice.** If only one library matches, the collector shows it: Enter confirms, and 0 skips. If several match, choose by number. Libraries from separate accounts are not merged.
+- **Playtime and source.** The source card shows what came through Galaxy. An incomplete cache refresh doesn't erase previously recorded time. When the local manifest confirms the cached game's identity, the game appears once.

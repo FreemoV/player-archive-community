@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Security / Уязвимость"
+    url: "https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately"
+    about: "Use private reporting in this repository's Security tab. / Используй приватный отчёт во вкладке Security."

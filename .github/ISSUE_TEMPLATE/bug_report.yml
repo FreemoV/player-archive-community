@@ -1,0 +1,49 @@
+name: "Bug report / Ошибка"
+description: "Report an ordinary app or import problem / Сообщить об обычной ошибке сайта или импорта"
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include API keys, tokens, cookies, account or profile links, full archives, or unredacted logs.
+        Этот отчёт публичный. Не добавляй ключи API, токены, cookies, личные ссылки, архивы или необезличенные журналы.
+        For security, use the repository's Security tab, not this form. / Об уязвимостях сообщай через вкладку Security, не здесь.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Where? / Где?"
+      options:
+        - "Windows import / Импорт с Windows"
+        - "Steam sync or sign-in / Синхронизация Steam или вход"
+        - "Library or genre map / Библиотека или карта жанров"
+        - "Overview or activity / Обзор или события"
+        - "Other / Другое"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / Шаги"
+      description: "What did you click or import? Describe the source, not your personal file. / Что нажал или импортировал? Укажи источник, а не личный файл."
+      placeholder: "1. Open Sources / Открыть «Источники»"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "Expected and actual result / Ожидание и результат"
+      description: "A short, redacted error message is useful. / Можно добавить короткую обезличенную ошибку."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Environment / Окружение"
+      description: "OS, browser, or collector version, if known. / Версия ОС, браузера или сборщика, если знаешь."
+  - type: checkboxes
+    id: public-data
+    attributes:
+      label: "Public report / Публичный отчёт"
+      options:
+        - label: "I removed sensitive data, and this isn't a security report. / Я убрал личные данные; это не сообщение об уязвимости."
+          required: true
