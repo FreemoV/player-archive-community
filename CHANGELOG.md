@@ -4,6 +4,16 @@
 
 This page separates changes already available in [the app](https://player-archive.player-archive-api.workers.dev/) from changes still being checked. See the [roadmap](ROADMAP.md) for priorities.
 
+## Бета #156 / Beta #156 · 23.12.2026
+
+- **Карта меток:** приоритет конкретных высокоранговых игровых меток Steam; слабые и неигровые метки не используются как жанры. Точный поджанр заменяет свой общий родитель при расчёте карты, исходные метки остаются в библиотеке и экспорте.
+- **Источники:** подтверждённое имя Steam имеет приоритет над названием из зеркального кэша той же игры. Игровое время и исходные записи не меняются.
+- **Мобильный интерфейс:** улучшены подписи плиток. Windows-сборщик и его [контрольная сумма](collector/WINDOWS-ZIP.sha256) остались прежними, как у №155.
+
+- **Tag map:** prioritize specific, high-ranked Steam gameplay tags; weak or non-game tags are not treated as genres. A specific subgenre replaces its general parent in map calculations; original tags remain available in the library and export.
+- **Sources:** a confirmed Steam title takes precedence over a mirrored cache title for the same game. Playtime and original observations remain unchanged.
+- **Mobile UI:** improved tile labels. The Windows collector and its [checksum](collector/WINDOWS-ZIP.sha256) are unchanged from #155.
+
 ## Бета #155 / Beta #155 · 22.12.2026
 
 **Опубликовано / Live.** [Проверяемый Windows-сборщик / Verifiable Windows collector](collector/README.md).
