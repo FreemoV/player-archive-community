@@ -4,6 +4,14 @@
 
 This page separates changes already available in [the app](https://player-archive.player-archive-api.workers.dev/) from changes still being checked. See the [roadmap](ROADMAP.md) for priorities.
 
+## Бета #158 / Beta #158 · 23.12.2026
+
+- **Обратная связь:** заметная ссылка в верхней навигации и на экране входа ведёт к формам GitHub для ошибок и предложений. Для отправки обращения понадобится аккаунт GitHub. Данные профиля автоматически не передаются.
+- Проверены русская и английская версии на ширине 390 и 1440 px. Сборщик и серверная часть не менялись.
+
+- **Feedback:** a visible link in the top navigation and sign-in screen opens GitHub issue forms for bugs and suggestions. A GitHub account is required to submit an issue. Profile data is not automatically sent.
+- Russian and English layouts were checked at 390 and 1440 px. The collector and backend are unchanged.
+
 ## Бета #157 / Beta #157 · 23.12.2026
 
 - **Карта жанров:** одна игра больше не повторяется в качестве обложки нескольких плиток. Если подходящей альтернативной обложки нет, сохраняется нейтральный фон. То же правило применяется к группе «Другие».
