@@ -4,6 +4,14 @@
 
 This page separates changes already available in [the app](https://player-archive.player-archive-api.workers.dev/) from changes still being checked. See the [roadmap](ROADMAP.md) for priorities.
 
+## Бета #157 / Beta #157 · 23.12.2026
+
+- **Карта жанров:** одна игра больше не повторяется в качестве обложки нескольких плиток. Если подходящей альтернативной обложки нет, сохраняется нейтральный фон. То же правило применяется к группе «Другие».
+- Игровое время, жанры и действительные лидеры остаются прежними. Windows-сборщик не изменён. Проверена отрисовка на 390 и 1440 px.
+
+- **Genre map:** the same game no longer supplies the artwork for multiple tiles. If no suitable alternative cover exists, a neutral background is used. The rule also applies to the Other group.
+- Playtime, tags, and actual genre leaders are unchanged. The Windows collector is unchanged. Rendering checks passed at 390 and 1440 px.
+
 ## Бета #156 / Beta #156 · 23.12.2026
 
 - **Карта меток:** приоритет конкретных высокоранговых игровых меток Steam; слабые и неигровые метки не используются как жанры. Точный поджанр заменяет свой общий родитель при расчёте карты, исходные метки остаются в библиотеке и экспорте.
